@@ -8,7 +8,7 @@
       content="IEEE tutorial website for Spatial Intelligence for Wireless Communications and Sensing by HKUST iComAI Lab."
     />
     <title>Spatial Intelligence for Wireless Communications and Sensing</title>
-    <link rel="stylesheet" href="styles.css?v=20261012" />
+    <link rel="stylesheet" href="styles.css?v=20261208" />
   </head>
   <body>
     <header class="site-header">
@@ -46,7 +46,7 @@
           </p>
           <div class="hero-actions">
             <a class="button primary" href="#outline">View Tutorial Outline</a>
-            <a class="button secondary" href="assets/slides/spatial_intelligence_tutorial_notes.pdf">Download Slides (PDF)</a>
+            <a class="button secondary" href="assets/slides/spatial_intelligence_tutorial_notes.pdf?v=20261208">Download Slides (PDF)</a>
           </div>
         </div>
         <div class="hero-visual">
@@ -122,7 +122,7 @@
         <h2>Tutorial Outline</h2>
         <p class="section-lead">
           Aligned with the slide deck
-          <a class="inline-link" href="assets/slides/spatial_intelligence_tutorial_notes.pdf">Spatial Intelligence Tutorial (PDF with notes)</a>.
+          <a class="inline-link" href="assets/slides/spatial_intelligence_tutorial_notes.pdf?v=20261208">Spatial Intelligence Tutorial (PDF)</a>.
         </p>
         <div class="timeline">
           <article class="timeline-item">
@@ -141,17 +141,16 @@
             <div>
               <h3>3D-GS Methods for Spatially Intelligent Channel Modelling</h3>
               <ul class="outline-list">
+                <li>Preliminaries of 3D-GS</li>
                 <li>
-                  <a class="inline-link" href="https://arxiv.org/abs/2412.04832" target="_blank" rel="noopener noreferrer">WRF-GS</a>:
-                  wireless field reconstruction
-                </li>
-                <li>
-                  From WRF to
-                  <a class="inline-link" href="https://ieeexplore.ieee.org/document/11258087" target="_blank" rel="noopener noreferrer">WRF-GS+</a>
+                  3D-GS for wireless field reconstruction —
+                  <a class="inline-link" href="https://arxiv.org/abs/2412.04832" target="_blank" rel="noopener noreferrer">WRF-GS</a>,
+                  <a class="inline-link" href="https://ieeexplore.ieee.org/document/11258087" target="_blank" rel="noopener noreferrer">WRF-GS+</a>,
+                  <a class="inline-link" href="https://arxiv.org/abs/2601.19216" target="_blank" rel="noopener noreferrer">URF-GS</a>
                 </li>
                 <li>
                   Temporal non-stationarity and mobility-aware modelling —
-                  <a class="inline-link" href="https://arxiv.org/abs/2605.16094" target="_blank" rel="noopener noreferrer">GeoGS-CE</a>
+                  <a class="inline-link" href="https://arxiv.org/abs/2612.09693v1" target="_blank" rel="noopener noreferrer">GeoBayes-CR</a>
                 </li>
               </ul>
             </div>
@@ -159,18 +158,18 @@
           <article class="timeline-item">
             <span class="time">Part III</span>
             <div>
-              <h3>Radio Map &amp; Spatial Intelligence Generalization</h3>
+              <h3>Generalizable Wireless Modeling with Spatial Intelligence</h3>
               <ul class="outline-list">
                 <li>
-                  Few/Zero-shot generalization in a single scene —
-                  <a class="inline-link" href="https://arxiv.org/abs/2601.19216" target="_blank" rel="noopener noreferrer">URF-GS</a>
-                </li>
-                <li>
-                  Generalization across scenes —
+                  Cross-scene radio fields from material-aware point clouds —
                   <a class="inline-link" href="https://arxiv.org/abs/2607.28994" target="_blank" rel="noopener noreferrer">Point2Radio</a>
                 </li>
                 <li>
-                  Indoor positioning —
+                  Generalizable radio propagation prediction from multi-view images —
+                  <a class="inline-link" href="https://arxiv.org/abs/2612.07512" target="_blank" rel="noopener noreferrer">Vision2Radio</a>
+                </li>
+                <li>
+                  Geometry-aware indoor wireless localization —
                   <a class="inline-link" href="https://arxiv.org/abs/2608.09285" target="_blank" rel="noopener noreferrer">GLocFM</a>
                 </li>
               </ul>
@@ -181,9 +180,16 @@
             <div>
               <h3>Spatial-Intelligent Enabled Applications</h3>
               <ul class="outline-list">
-                <li>Intelligent Agents</li>
-                <li>Beamforming</li>
-                <li>AP Deployment and Low-altitude Spatial Intelligence</li>
+                <li>Intelligent Agents: ChannelAgent</li>
+                <li>
+                  Beamforming —
+                  <a class="inline-link" href="https://arxiv.org/abs/2608.05896" target="_blank" rel="noopener noreferrer">GSBF</a>
+                </li>
+                <li>
+                  Spatial Intelligence towards Active Sampling —
+                  <a class="inline-link" href="https://arxiv.org/abs/2609.34172" target="_blank" rel="noopener noreferrer">GPARA</a>,
+                  <a class="inline-link" href="https://arxiv.org/abs/2610.37717" target="_blank" rel="noopener noreferrer">GraphBARC</a>
+                </li>
               </ul>
             </div>
           </article>
@@ -267,7 +273,7 @@
           </div>
         </div>
 
-        <div class="ack-block">
+        <div class="ack-block" id="acknowledgments">
           <p class="eyebrow">Acknowledgments</p>
           <p class="thanks-lead">
             For significant contributions to the tutorial materials, we also thank:
@@ -299,6 +305,14 @@
                 >Google Scholar</a>
               </div>
             </li>
+            <li>
+              <strong>Wangqian Chen <span class="cn-name">陈旺谦</span></strong>
+              <span class="ack-note">For active sampling and radio map refinement</span>
+              <div class="ack-papers">
+                <a class="ack-link" href="https://arxiv.org/abs/2609.34172" target="_blank" rel="noopener noreferrer">GPARA — Graph-Posterior-Aligned Refinement and Active Acquisition for Grounding Diffusion Priors</a>
+                <a class="ack-link" href="https://arxiv.org/abs/2610.37717" target="_blank" rel="noopener noreferrer">GraphBARC — Learning Graph Beliefs for Active Radio Mapping With Decision-Certified Multi-Step Sensing</a>
+              </div>
+            </li>
           </ul>
         </div>
       </section>
@@ -325,9 +339,9 @@
         <p class="eyebrow">Resources</p>
         <h2>Materials</h2>
         <div class="resource-list">
-          <a class="resource-card" href="assets/slides/spatial_intelligence_tutorial_notes.pdf">
+          <a class="resource-card" href="assets/slides/spatial_intelligence_tutorial_notes.pdf?v=20261208">
             <span>Slides</span>
-            <strong>Tutorial PDF (with notes)</strong>
+            <strong>Tutorial PDF</strong>
           </a>
           <a class="resource-card" href="#key-papers">
             <span>Reference Papers</span>

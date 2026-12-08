@@ -449,13 +449,13 @@ h3 {
   padding: 0;
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
-  max-width: 44rem;
 }
 
 .ack-list li {
   display: grid;
+  align-content: start;
   gap: 6px;
   padding: 16px 18px;
   border: 1px solid var(--line);
@@ -472,6 +472,16 @@ h3 {
 .ack-note {
   color: var(--muted);
   font-size: 0.95rem;
+}
+
+.ack-papers {
+  display: grid;
+  gap: 10px;
+}
+
+.ack-papers .ack-link {
+  word-break: normal;
+  overflow-wrap: anywhere;
 }
 
 .ack-meta {
